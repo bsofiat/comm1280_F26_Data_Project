@@ -11,8 +11,8 @@ I focused on YouTube, Facebook, Instagram, and TikTok, chosen using Pew Research
 ## Contents
 
 - [`presentations/`](presentations/): initial and final presentations
-- [`notebooks/`](notebooks/): Python analysis of the Pew and Meta data
+- [`data_analysis/`](data_analysis/): Python analysis of the Pew and Meta data
 - [`data/`](data/): the datasets used and their sources
-- [`blog_and_creative_output/`](blog_and_creative_output/): the data blog and narrated video
+- [`data_story`](data_story/): the data blog and narrated video
 
-Each folder has its own README with more detail.
+Each folder has more detail.
