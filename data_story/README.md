@@ -13,5 +13,6 @@ A blog post that starts with the dead internet theory, the idea that most of the
 **Format:** Narrated video (about 10 minutes)
 
 **Link:** https://drive.google.com/drive/folders/19_kjFcsDZZHvkhk9jUsEDmI9paT33cH2?usp=sharing
+![Screenshot of the narrated video](bleh.png)
 
 A voiceover video with charts and screenshots from the analysis. It covers what bots are, how to spot them, why they matter, my analysis of platform data, and takeaways from the research studies. The video is hosted on Google Drive because the file is too large for GitHub.
