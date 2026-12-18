@@ -45,6 +45,6 @@ Pew Research Center. (n.d.). Social media fact sheet. https://www.pewresearch.or
 Pew Research Center. (n.d.). How often teens visit online platforms. https://www.pewresearch.org/chart/how-often-teens-visit-online-platforms/
 Cybersecurity and Infrastructure Security Agency. (n.d.). Social media bots infographic set. https://www.cisa.gov/sites/default/files/publications/social_media_bots_infographic_set_508.pdf
 **Images**
-Unsplash, blue plastic robot toy: https://unsplash.com/photos/blue-plastic-robot-toy-R4WCbazrD1g. Credit the photographer as "Photo by [name] on Unsplash." I can't see the name from the link, so grab it from the page.
+Unsplash, blue plastic robot toy: https://unsplash.com/photos/blue-plastic-robot-toy-R4WCbazrD1g
 Cloudflare. (n.d.). What is a bot? https://www.cloudflare.com/learning/bots/what-is-a-bot/
 Buffer. (n.d.). Bot or not? Identifying Twitter bots with machine learning. https://buffer.com/resources/bot-not-identifying-twitter-bots-machine-learning/
